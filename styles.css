@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+header.header-pro {
+    background: #1a237e;
+    color: #fff;
+    padding: 1.5em 0 1em 0;
+    box-shadow: 0 2px 8px rgba(26,35,126,0.08);
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    margin-bottom: 0.5em;
+}
+.logo {
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 8px rgba(26,35,126,0.15);
+}
+.site-title {
+    font-size: 2.2em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 2em;
+    justify-content: center;
+    margin: 0;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: color 0.2s;
+}
+nav a:focus, nav a:hover {
+    color: #ffeb3b;
+    outline: 2px solid #ffeb3b;
+    outline-offset: 2px;
+}
+main {
+    max-width: 900px;
+    margin: 2.5em auto 4em auto;
+    padding: 2em;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(26,35,126,0.07);
+}
+section {
+    margin-bottom: 2.5em;
+}
+.hero {
+    text-align: center;
+    padding-bottom: 1.5em;
+}
+.hero h2 {
+    font-size: 2em;
+    color: #1a237e;
+    margin-bottom: 0.5em;
+}
+.galeria, .galeria-contacto {
+    text-align: center;
+}
+.imagenes-proyectos {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    flex-wrap: wrap;
+    margin-top: 1em;
+}
+.imagenes-proyectos img {
+    max-width: 180px;
+    border: 2px solid #1a237e;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(26,35,126,0.10);
+    background: #fff;
+}
+.contacto form {
+    background: #f5f7fa;
+    padding: 1.5em;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(26,35,126,0.05);
+    max-width: 500px;
+    margin: 0 auto 2em auto;
+}
+label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    color: #1a237e;
+}
+input, textarea {
+    width: 100%;
+    padding: 0.7em;
+    margin-bottom: 1.2em;
+    border: 1.5px solid #1a237e;
+    border-radius: 6px;
+    font-size: 1em;
+    background: #fff;
+    color: #1a1a1a;
+}
+input:focus, textarea:focus {
+    outline: 2px solid #ffeb3b;
+    border-color: #ffeb3b;
+}
+button {
+    background-color: #1a237e;
+    color: #fff;
+    border: none;
+    padding: 0.9em 2em;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:focus, button:hover {
+    background-color: #3949ab;
+    color: #ffeb3b;
+}
+footer {
+    background-color: #1a237e;
+    color: #fff;
+    text-align: center;
+    padding: 1.2em 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    font-size: 1em;
+    letter-spacing: 1px;
+    box-shadow: 0 -2px 8px rgba(26,35,126,0.08);
+}
